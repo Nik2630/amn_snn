@@ -1,0 +1,30 @@
+{
+  "method": "naive_snn",
+  "seed": 44,
+  "epochs_per_task": 10,
+  "num_tasks": 1,
+  "batch_size": 64,
+  "initial_accuracy_per_task": [
+    0.6375
+  ],
+  "initial_f1_per_task": [
+    0.6221587970161488
+  ],
+  "summary": {
+    "avg_final_accuracy": 0.494,
+    "avg_final_f1": 0.3315287251090229,
+    "avg_forgetting": 0.0,
+    "bwt": 0.0
+  },
+  "accuracy_matrix": [
+    [
+      0.494
+    ]
+  ],
+  "f1_matrix": [
+    [
+      0.3315287251090229
+    ]
+  ],
+  "final_total_neurons": 64
+}

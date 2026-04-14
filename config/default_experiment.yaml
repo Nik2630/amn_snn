@@ -1,0 +1,53 @@
+seed: 42
+device: auto
+
+scenario:
+  name: split_cifar10
+  pair_mode: true
+  pair_seed: null
+  pairs_per_anchor: 10
+  task_splits:
+    - [0, 1]
+    - [2, 3]
+    - [4, 5]
+    - [6, 7]
+    - [8, 9]
+  batch_size: 128
+  num_workers: 2
+
+model:
+  input_dim: 3072
+  num_classes: 2
+  snn_stem_hidden_dim: 1024
+  num_groups: 4
+  base_neurons_per_group: 16
+  max_total_neurons: 512
+  time_steps: 25
+  beta: 0.95
+  threshold_lambda: 0.1
+  threshold_momentum: 0.95
+  growth_patience: 3
+  base_growth: 24
+  min_growth: 4
+  max_growth: 48
+  overlap_smoothing: 0.1
+  adaptation_lr_scale: 5.0
+
+training:
+  epochs_per_task: 3
+  lr: 0.00001
+  weight_decay: 0.0001
+  use_binary_objective: true
+  tune_binary_threshold: true
+  pretrain_enabled: true
+  pretrain_epochs: 4
+  pretrain_max_batches_per_task: 40
+  freeze_old_blocks_after_growth: true
+  freeze_stem_during_growth_phase: true
+  growth_plasticity_steps: 50
+  transition_guard_epochs: 1
+  transition_stability_lambda: 0.0001
+  log_eval_each_epoch: true
+
+logging:
+  log_every_steps: 20

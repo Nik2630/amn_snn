@@ -1,0 +1,15 @@
+name: amn_snn
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - pip
+  - pip:
+      - snntorch
+      - pyyaml
+      - tqdm
+      - matplotlib
+      - jupyterlab

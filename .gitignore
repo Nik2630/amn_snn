@@ -1,0 +1,11 @@
+.pytest_cache/
+amn_snn/__pycache__/
+amn_snn/data/__pycache__/
+amn_snn/models/__pycache__/
+amn_snn/training/__pycache__/
+amn_snn/evaluation/__pycache__
+amn_snn.egg-info/
+data/
+paper/
+tests/__pycache__/
+pyproject.toml

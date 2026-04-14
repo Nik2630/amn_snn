@@ -1,0 +1,8 @@
+{
+  "amn": {
+    "avg_final_accuracy_mean": 0.5703333333333334,
+    "avg_final_f1_mean": 0.5696476569910385,
+    "avg_forgetting_mean": 0.09218749999999998,
+    "bwt_mean": -0.08991249999999998
+  }
+}
